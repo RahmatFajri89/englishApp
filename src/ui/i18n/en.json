@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "exercise": "Exercise",
+    "speaking": "Speaking",
+    "writing": "Writing",
+    "conversation": "Conversation",
+    "history": "History",
+    "settings": "Settings",
+    "theory": "Theory",
+    "onboarding": "Onboarding",
+    "primary": "Primary navigation"
+  },
+  "shell": {
+    "themeToDark": "Switch to dark theme",
+    "themeToLight": "Switch to light theme",
+    "switchToEnglish": "Switch language to English",
+    "switchToIndonesian": "Switch language to Bahasa Indonesia"
+  },
+  "pages": {
+    "placeholder": "This page will be available in a later step."
+  },
+  "preferences": {
+    "unsavedBanner": "Preferences are not yet saved."
+  },
+  "speaking": {
+    "recordButton": "Start recording",
+    "stopButton": "Stop",
+    "recordingStatus": "Recording",
+    "level": "Audio level",
+    "errors": {
+      "tooShort": "Recording too short. Record at least 0.5 seconds and try again.",
+      "noAudio": "No voice detected. Make sure your microphone is on and record again.",
+      "permissionDenied": "Microphone permission denied. Enable microphone access in your browser settings.",
+      "noDevice": "No microphone found. Connect an audio device and try again.",
+      "unsupported": "This browser does not support audio recording."
+    },
+    "permissionRecovery": "To record, open the site settings in your browser, allow microphone access, then reload the page."
+  },
+  "errors": {
+    "permissionDenied": {
+      "microphone": "Microphone permission denied. Enable microphone access in your browser settings."
+    }
+  },
+  "offline": {
+    "badge": "Offline mode",
+    "fallbackBadge": "Offline mode active",
+    "tooltip": "This feature is currently running in offline mode."
+  },
+  "disabledControl": {
+    "defaultMessage": "Fitur memerlukan koneksi internet"
+  },
+  "corrections": {
+    "listLabel": "Corrections list",
+    "empty": "No corrections were found.",
+    "tapHint": "Tap to see the theory explanation.",
+    "categoryLabel": "Category",
+    "severity": {
+      "minor": "Minor",
+      "major": "Major"
+    }
+  },
+  "theory": {
+    "indonesianHeading": "Bahasa Indonesia",
+    "englishHeading": "English",
+    "examplesHeading": "Examples",
+    "englishUnavailable": "English version is not available for this explanation yet.",
+    "fallbackBadge": "Offline template explanation"
+  },
+  "consent": {
+    "title": "Privacy Consent",
+    "intro": "This app will send your practice data to external AI services only when you consent. Your data stays yours and API keys are stored encrypted on this device.",
+    "providersHeading": "AI service providers that will be contacted:",
+    "footnote": "You can revoke consent at any time from the Settings menu.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "radar": {
+    "figureAriaLabel": "Six-dimension skill radar chart",
+    "unverifiedBadge": "estimate only",
+    "axisActionAriaLabel": "{{dimension}}, score {{score}}. Tap to view the three lowest exercises in the last 30 days.",
+    "axisActionAriaLabelUnverified": "{{dimension}} (estimate only), score {{score}}. Tap to view the three lowest exercises in the last 30 days."
+  },
+  "radarAxis": {
+    "pronunciation": "Pronunciation",
+    "grammar": "Grammar",
+    "vocabulary": "Vocabulary",
+    "fluency": "Fluency",
+    "writing_coherence": "Writing coherence",
+    "writing_mechanics": "Writing mechanics"
+  },
+  "onboarding": {
+    "title": "Initial assessment",
+    "intro": "Let us gauge your English level so we can tailor your practice. Estimated time: ≤ 15 minutes. You may skip anytime.",
+    "steps": {
+      "consent": "Consent",
+      "goals": "Goals",
+      "speaking": "Speaking",
+      "writing": "Writing",
+      "review": "Done"
+    },
+    "common": {
+      "next": "Next",
+      "back": "Back",
+      "skip": "Skip the whole assessment",
+      "skipStep": "Skip this step",
+      "submit": "Finish",
+      "estimatedMinutes": "About {{minutes}} min"
+    },
+    "goals": {
+      "heading": "Choose one or more goals",
+      "helper": "You can change this later in Settings.",
+      "minOne": "Choose at least one goal.",
+      "items": {
+        "daily_conversation": "Daily conversation",
+        "travel": "Travel",
+        "business": "Business & professional",
+        "academic": "Academic",
+        "exam_prep_IELTS": "IELTS preparation",
+        "exam_prep_TOEFL": "TOEFL preparation"
+      }
+    },
+    "speaking": {
+      "heading": "Speaking task",
+      "promptIntro": "Read the sentence below clearly:",
+      "ready": "Ready to record?",
+      "doneBadge": "Done",
+      "skipMic": "Skip (microphone unavailable)",
+      "noProvider": "No AI provider configured: scores computed locally as an estimate.",
+      "complete": "Done with estimate"
+    },
+    "writing": {
+      "heading": "Writing task",
+      "instruction": "Write 30–80 words to answer the prompt.",
+      "submit": "Evaluate writing",
+      "wordCount": "{{count}} words",
+      "rangeReminder": "Ideal length 30–80 words.",
+      "noProvider": "No AI provider configured: scores computed locally as an estimate."
+    },
+    "review": {
+      "heading": "All done!",
+      "cefr": "Estimated CEFR: {{level}}",
+      "note": "Your initial profile is shown as an estimate until you complete at least five exercises per dimension.",
+      "go": "Start learning"
+    },
+    "skipConfirm": {
+      "title": "Skip the assessment?",
+      "body": "You will start with a default profile (CEFR B1, all scores 50). You can still verify it by completing exercises later.",
+      "confirm": "Yes, skip",
+      "cancel": "Cancel"
+    },
+    "errors": {
+      "consentRequired": "Privacy consent is required before the full assessment."
+    }
+  },
+  "writingExercise": {
+    "title": "Writing task",
+    "promptHeading": "Prompt",
+    "wordCount": "{{count}} words",
+    "rangeLabel": "Allowed length: {{min}}–{{max}} words",
+    "outOfRange": "Length ({{count}} words) is out of {{min}}–{{max}}. Adjust and resubmit.",
+    "submit": "Submit for evaluation",
+    "retry": "Try again",
+    "retryHint": "Try again in {{seconds}} s",
+    "scoresHeading": "Scores",
+    "emptyCorrections": "No issues detected. Nice work!",
+    "evaluating": "Evaluating…",
+    "providerMissing": "No AI provider configured. Open Settings to add an API key.",
+    "pending": "Draft saved — the system will retry evaluation automatically."
+  },
+  "speakingExercise": {
+    "title": "Speaking task",
+    "targetHeading": "Read clearly:",
+    "listenModel": "Listen to model",
+    "scoresHeading": "Scores",
+    "transcriptHeading": "Transcript",
+    "transcriptUnavailable": "Transcript unavailable",
+    "scoreUnavailable": "Score unavailable",
+    "wordsHeading": "Per word",
+    "submitAgain": "Record again",
+    "offlineFallback": "ASR is running in offline mode.",
+    "providerMissing": "No AI provider configured: recording will be evaluated locally."
+  },
+  "conversationPage": {
+    "title": "Conversation",
+    "intro": "Pick a scenario then have a short conversation with the AI tutor.",
+    "scenarios": {
+      "ordering_food": {
+        "label": "Ordering food",
+        "description": "Order menu items, ask for recommendations, and settle the bill."
+      },
+      "small_talk": {
+        "label": "Small talk",
+        "description": "Weekend, weather, and simple plans."
+      },
+      "job_interview": {
+        "label": "Job interview",
+        "description": "Self-introduction, strengths/weaknesses, motivation."
+      },
+      "asking_directions": {
+        "label": "Asking directions",
+        "description": "Asking for places and transport options."
+      },
+      "doctor_visit": {
+        "label": "Doctor visit",
+        "description": "Describe symptoms, short history, and next steps."
+      }
+    },
+    "start": "Start conversation",
+    "end": "End session",
+    "yourTurn": "Your turn — record a response (1–30 s).",
+    "tutorTyping": "Tutor is replying…",
+    "hint": "Get a hint",
+    "summary": {
+      "heading": "Session summary",
+      "topErrors": "Top error categories",
+      "newVocab": "New vocabulary",
+      "suggestions": "Follow-up suggestions"
+    },
+    "offlineDisabled": "Conversation requires internet. Connect to start.",
+    "needsConsent": "Grant privacy consent first in Settings."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "weeklySummary": "Last 7 days",
+    "lessonCount": "{{count}} lessons",
+    "totalMinutes": "{{minutes}} min",
+    "dueCount": "{{count}} cards due",
+    "empty": "No activity in the last 7 days. Pick a daily lesson to begin.",
+    "dailyLessons": "Daily lessons",
+    "insightsHeading": "Insights for you",
+    "noLessons": "No lesson recommendations yet."
+  },
+  "history": {
+    "title": "History",
+    "empty": "No history yet. Complete exercises to fill it.",
+    "detailUnavailable": "Detail is incomplete for this entry.",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page {{page}}",
+    "completedAt": "Completed at"
+  },
+  "settings": {
+    "title": "Settings",
+    "sections": {
+      "appearance": "Appearance",
+      "language": "Language",
+      "privacy": "Privacy",
+      "providers": "AI Providers",
+      "dailyGoal": "Daily goal"
+    },
+    "theme": {
+      "label": "Theme",
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "language": {
+      "label": "Interface language",
+      "id": "Bahasa Indonesia",
+      "en": "English"
+    },
+    "fontScale": {
+      "label": "Text size"
+    },
+    "bilingualTheory": {
+      "label": "Show bilingual theory explanations"
+    },
+    "persistAudio": {
+      "label": "Store recorded audio locally",
+      "help": "When off, audio is discarded right after scoring."
+    },
+    "export": {
+      "button": "Export data",
+      "success": "Export file created.",
+      "failed": "Export failed. Try again."
+    },
+    "wipe": {
+      "button": "Delete all data",
+      "confirmTitle": "Delete all data?",
+      "confirmBody": "This erases all local data and queues deletion at AI providers. Cannot be undone.",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "queued": "Deletion is in progress."
+    },
+    "provider": {
+      "primaryLabel": "Primary provider (Groq)",
+      "secondaryLabel": "Secondary provider (Gemini)",
+      "apiKey": "API key",
+      "baseUrl": "Base URL",
+      "model": "Model",
+      "save": "Save",
+      "ping": "Test connection",
+      "pingOk": "Connection OK.",
+      "pingFail": "Connection failed: {{message}}",
+      "remove": "Remove",
+      "guideLink": "Provider setup guide"
+    },
+    "dailyGoal": {
+      "minutes": "Minutes per day",
+      "ratio": "Speaking : Writing ratio",
+      "save": "Save goal",
+      "invalidRatio": "Ratio must be a multiple of 5 and sum to 100."
+    }
+  }
+}

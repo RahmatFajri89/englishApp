@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Brand mark sederhana untuk PWA "EngLearn" (task 13.1).
+
+  Catatan placeholder:
+    - Bentuk: kotak biru (#1D4ED8 — token `primary` light theme,
+      lihat src/ui/theme/tokens.ts) dengan huruf "E" putih, mengikuti
+      design system warna Req 10.6 (kontras ≥4.5:1 untuk teks normal).
+    - Aset ini berfungsi sebagai favicon dan icon manifest (sizes "any",
+      purpose "any maskable") sampai aset PNG final tersedia.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EngLearn">
+  <rect width="512" height="512" rx="96" ry="96" fill="#1D4ED8"/>
+  <path
+    fill="#FFFFFF"
+    d="M168 128h176v52H224v54h112v52H224v54h120v52H168z"
+  />
+</svg>

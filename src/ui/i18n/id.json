@@ -1,0 +1,305 @@
+{
+  "nav": {
+    "dashboard": "Dasbor",
+    "exercise": "Latihan",
+    "speaking": "Berbicara",
+    "writing": "Menulis",
+    "conversation": "Percakapan",
+    "history": "Riwayat",
+    "settings": "Pengaturan",
+    "theory": "Teori",
+    "onboarding": "Penilaian Awal",
+    "primary": "Navigasi utama"
+  },
+  "shell": {
+    "themeToDark": "Ganti ke tema gelap",
+    "themeToLight": "Ganti ke tema terang",
+    "switchToEnglish": "Ganti bahasa ke English",
+    "switchToIndonesian": "Ganti bahasa ke Bahasa Indonesia"
+  },
+  "pages": {
+    "placeholder": "Halaman ini akan tersedia pada tahap berikutnya."
+  },
+  "preferences": {
+    "unsavedBanner": "Preferensi belum tersimpan."
+  },
+  "speaking": {
+    "recordButton": "Mulai rekam",
+    "stopButton": "Berhenti",
+    "recordingStatus": "Sedang merekam",
+    "level": "Tingkat suara",
+    "errors": {
+      "tooShort": "Rekaman terlalu pendek. Rekam minimal 0,5 detik dan coba lagi.",
+      "noAudio": "Suara tidak terdeteksi. Pastikan mikrofon aktif lalu rekam ulang.",
+      "permissionDenied": "Izin mikrofon ditolak. Aktifkan akses mikrofon di pengaturan browser.",
+      "noDevice": "Mikrofon tidak ditemukan. Sambungkan perangkat audio lalu coba lagi.",
+      "unsupported": "Browser ini tidak mendukung perekaman audio."
+    },
+    "permissionRecovery": "Untuk merekam, buka pengaturan situs di browser, izinkan akses mikrofon, lalu muat ulang halaman."
+  },
+  "errors": {
+    "permissionDenied": {
+      "microphone": "Izin mikrofon ditolak. Aktifkan akses mikrofon di pengaturan browser."
+    }
+  },
+  "offline": {
+    "badge": "Mode offline",
+    "fallbackBadge": "Mode offline aktif",
+    "tooltip": "Fitur ini sedang berjalan dalam mode offline."
+  },
+  "disabledControl": {
+    "defaultMessage": "Fitur memerlukan koneksi internet"
+  },
+  "corrections": {
+    "listLabel": "Daftar koreksi",
+    "empty": "Tidak ada koreksi yang ditemukan.",
+    "tapHint": "Ketuk untuk melihat penjelasan teori.",
+    "categoryLabel": "Kategori",
+    "severity": {
+      "minor": "Ringan",
+      "major": "Berat"
+    }
+  },
+  "theory": {
+    "indonesianHeading": "Bahasa Indonesia",
+    "englishHeading": "English",
+    "examplesHeading": "Contoh",
+    "englishUnavailable": "Versi Bahasa Inggris belum tersedia untuk penjelasan ini.",
+    "fallbackBadge": "Penjelasan template offline"
+  },
+  "consent": {
+    "title": "Persetujuan Privasi",
+    "intro": "Aplikasi ini akan mengirim data latihanmu ke layanan AI eksternal hanya saat kamu menyetujui. Data tetap milikmu dan kunci API disimpan terenkripsi di perangkat.",
+    "providersHeading": "Penyedia layanan AI yang akan dihubungi:",
+    "footnote": "Kamu dapat mencabut persetujuan kapan saja melalui menu Pengaturan.",
+    "accept": "Setuju",
+    "decline": "Tolak"
+  },
+  "radar": {
+    "figureAriaLabel": "Diagram radar enam dimensi kemampuan",
+    "unverifiedBadge": "estimasi sementara",
+    "axisActionAriaLabel": "{{dimension}}, skor {{score}}. Ketuk untuk lihat tiga latihan terendah dalam 30 hari.",
+    "axisActionAriaLabelUnverified": "{{dimension}} (estimasi sementara), skor {{score}}. Ketuk untuk lihat tiga latihan terendah dalam 30 hari."
+  },
+  "radarAxis": {
+    "pronunciation": "Pelafalan",
+    "grammar": "Tata bahasa",
+    "vocabulary": "Kosakata",
+    "fluency": "Kelancaran",
+    "writing_coherence": "Kepaduan tulisan",
+    "writing_mechanics": "Mekanika tulisan"
+  },
+  "onboarding": {
+    "title": "Penilaian Awal",
+    "intro": "Mari kita kenali tingkat Bahasa Inggrismu agar latihan dapat disesuaikan. Total estimasi waktu: ≤ 15 menit. Kamu juga dapat melewatinya kapan saja.",
+    "steps": {
+      "consent": "Persetujuan",
+      "goals": "Tujuan Belajar",
+      "speaking": "Berbicara",
+      "writing": "Menulis",
+      "review": "Selesai"
+    },
+    "common": {
+      "next": "Lanjut",
+      "back": "Kembali",
+      "skip": "Lewati seluruh penilaian",
+      "skipStep": "Lewati langkah ini",
+      "submit": "Selesaikan",
+      "estimatedMinutes": "Estimasi {{minutes}} menit"
+    },
+    "goals": {
+      "heading": "Pilih satu atau lebih tujuan",
+      "helper": "Kamu dapat mengubahnya nanti di Pengaturan.",
+      "minOne": "Pilih minimal satu tujuan.",
+      "items": {
+        "daily_conversation": "Percakapan sehari-hari",
+        "travel": "Bepergian",
+        "business": "Bisnis & profesional",
+        "academic": "Akademik",
+        "exam_prep_IELTS": "Persiapan IELTS",
+        "exam_prep_TOEFL": "Persiapan TOEFL"
+      }
+    },
+    "speaking": {
+      "heading": "Tugas Berbicara",
+      "promptIntro": "Baca kalimat berikut dengan jelas:",
+      "ready": "Siap merekam?",
+      "doneBadge": "Selesai",
+      "skipMic": "Lewati (izin mikrofon tidak tersedia)",
+      "noProvider": "Tidak ada konfigurasi penyedia AI: skor dihitung lokal sebagai estimasi sementara.",
+      "complete": "Selesai dengan estimasi"
+    },
+    "writing": {
+      "heading": "Tugas Menulis",
+      "instruction": "Tulis 30–80 kata untuk menjawab prompt berikut.",
+      "submit": "Evaluasi tulisan",
+      "wordCount": "{{count}} kata",
+      "rangeReminder": "Panjang ideal 30–80 kata.",
+      "noProvider": "Tidak ada konfigurasi penyedia AI: skor dihitung lokal sebagai estimasi sementara."
+    },
+    "review": {
+      "heading": "Selesai!",
+      "cefr": "Estimasi CEFR: {{level}}",
+      "note": "Profil awalmu akan ditampilkan sebagai \"estimasi sementara\" hingga kamu menyelesaikan minimal lima latihan per dimensi.",
+      "go": "Mulai belajar"
+    },
+    "skipConfirm": {
+      "title": "Lewati penilaian?",
+      "body": "Kamu akan mulai dengan profil default (CEFR B1, semua skor 50). Kamu masih bisa menyelesaikan latihan nanti untuk memverifikasi.",
+      "confirm": "Ya, lewati",
+      "cancel": "Batal"
+    },
+    "errors": {
+      "consentRequired": "Persetujuan privasi diperlukan untuk lanjut ke penilaian penuh."
+    }
+  },
+  "writingExercise": {
+    "title": "Tugas Menulis",
+    "promptHeading": "Prompt",
+    "wordCount": "{{count}} kata",
+    "rangeLabel": "Panjang yang diperbolehkan: {{min}}–{{max}} kata",
+    "outOfRange": "Panjang teks ({{count}} kata) di luar rentang {{min}}–{{max}}. Sesuaikan lalu kirim ulang.",
+    "submit": "Kirim untuk evaluasi",
+    "retry": "Coba lagi",
+    "retryHint": "Coba lagi dalam {{seconds}} detik",
+    "scoresHeading": "Skor",
+    "emptyCorrections": "Tidak ada kesalahan yang terdeteksi. Kerja bagus!",
+    "evaluating": "Sedang mengevaluasi…",
+    "providerMissing": "Belum ada konfigurasi penyedia AI. Buka Pengaturan untuk menambahkan API key.",
+    "pending": "Tulisan disimpan sebagai draf — sistem akan mencoba evaluasi otomatis."
+  },
+  "speakingExercise": {
+    "title": "Tugas Berbicara",
+    "targetHeading": "Baca dengan jelas:",
+    "listenModel": "Dengarkan contoh",
+    "scoresHeading": "Skor",
+    "transcriptHeading": "Transkrip",
+    "transcriptUnavailable": "Transkrip tidak tersedia",
+    "scoreUnavailable": "Skor tidak tersedia",
+    "wordsHeading": "Per kata",
+    "submitAgain": "Rekam ulang",
+    "offlineFallback": "ASR berjalan dalam mode offline.",
+    "providerMissing": "Belum ada konfigurasi penyedia AI: rekaman akan dievaluasi lokal."
+  },
+  "conversationPage": {
+    "title": "Percakapan",
+    "intro": "Pilih skenario, lalu lakukan percakapan singkat dengan tutor AI.",
+    "scenarios": {
+      "ordering_food": {
+        "label": "Memesan makanan",
+        "description": "Latihan memesan menu, bertanya rekomendasi, dan menyelesaikan pembayaran."
+      },
+      "small_talk": {
+        "label": "Obrolan ringan",
+        "description": "Topik akhir pekan, cuaca, dan rencana sederhana."
+      },
+      "job_interview": {
+        "label": "Wawancara kerja",
+        "description": "Perkenalan diri, kekuatan/kelemahan, alasan melamar."
+      },
+      "asking_directions": {
+        "label": "Menanyakan arah",
+        "description": "Latihan menanyakan lokasi dan transportasi."
+      },
+      "doctor_visit": {
+        "label": "Kunjungan dokter",
+        "description": "Menjelaskan keluhan, riwayat singkat, dan saran tindakan."
+      }
+    },
+    "start": "Mulai percakapan",
+    "end": "Akhiri sesi",
+    "yourTurn": "Giliranmu — rekam respon (1–30 detik).",
+    "tutorTyping": "Tutor sedang menjawab…",
+    "hint": "Minta bantuan",
+    "summary": {
+      "heading": "Ringkasan sesi",
+      "topErrors": "Kategori kesalahan utama",
+      "newVocab": "Kosakata baru",
+      "suggestions": "Saran tindak lanjut"
+    },
+    "offlineDisabled": "Percakapan membutuhkan koneksi internet. Sambungkan internet untuk memulai.",
+    "needsConsent": "Setujui kebijakan privasi terlebih dahulu di Pengaturan."
+  },
+  "dashboard": {
+    "title": "Dasbor",
+    "weeklySummary": "Ringkasan 7 hari",
+    "lessonCount": "{{count}} latihan",
+    "totalMinutes": "{{minutes}} menit",
+    "dueCount": "{{count}} kartu ulang",
+    "empty": "Belum ada aktivitas dalam 7 hari terakhir. Pilih latihan harian untuk memulai.",
+    "dailyLessons": "Latihan harian",
+    "insightsHeading": "Wawasan untukmu",
+    "noLessons": "Belum ada rekomendasi latihan."
+  },
+  "history": {
+    "title": "Riwayat",
+    "empty": "Belum ada riwayat latihan. Selesaikan latihan untuk mengisinya.",
+    "detailUnavailable": "Detail tidak lengkap untuk entri ini.",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
+    "page": "Halaman {{page}}",
+    "completedAt": "Selesai pada"
+  },
+  "settings": {
+    "title": "Pengaturan",
+    "sections": {
+      "appearance": "Tampilan",
+      "language": "Bahasa",
+      "privacy": "Privasi",
+      "providers": "Penyedia AI",
+      "dailyGoal": "Target harian"
+    },
+    "theme": {
+      "label": "Tema",
+      "light": "Terang",
+      "dark": "Gelap"
+    },
+    "language": {
+      "label": "Bahasa antarmuka",
+      "id": "Bahasa Indonesia",
+      "en": "English"
+    },
+    "fontScale": {
+      "label": "Ukuran teks"
+    },
+    "bilingualTheory": {
+      "label": "Tampilkan penjelasan dwibahasa"
+    },
+    "persistAudio": {
+      "label": "Simpan audio rekaman secara lokal",
+      "help": "Saat dimatikan, audio dibuang segera setelah skor dihitung."
+    },
+    "export": {
+      "button": "Ekspor data",
+      "success": "Berkas ekspor berhasil dibuat.",
+      "failed": "Gagal membuat ekspor. Coba lagi."
+    },
+    "wipe": {
+      "button": "Hapus semua data",
+      "confirmTitle": "Hapus semua data?",
+      "confirmBody": "Tindakan ini menghapus seluruh data lokal dan menjadwalkan penghapusan dari penyedia AI. Tidak dapat dibatalkan.",
+      "confirm": "Hapus",
+      "cancel": "Batal",
+      "queued": "Penghapusan sedang berjalan."
+    },
+    "provider": {
+      "primaryLabel": "Penyedia utama (Groq)",
+      "secondaryLabel": "Penyedia sekunder (Gemini)",
+      "apiKey": "API Key",
+      "baseUrl": "Base URL",
+      "model": "Model",
+      "save": "Simpan",
+      "ping": "Uji koneksi",
+      "pingOk": "Koneksi berhasil.",
+      "pingFail": "Koneksi gagal: {{message}}",
+      "remove": "Hapus konfigurasi",
+      "guideLink": "Panduan setup penyedia"
+    },
+    "dailyGoal": {
+      "minutes": "Menit per hari",
+      "ratio": "Rasio Berbicara : Menulis",
+      "save": "Simpan target",
+      "invalidRatio": "Rasio harus kelipatan 5 dan total 100."
+    }
+  }
+}
